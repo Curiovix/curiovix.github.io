@@ -118,20 +118,25 @@ document.addEventListener('DOMContentLoaded', () => {
   // Melodiq Google Play CTA toggle
   const melodiqLiveBtns = document.querySelectorAll('.melodiq-play-btn');
   const melodiqComingBtns = document.querySelectorAll('.melodiq-play-coming');
-  if (SITE.MELODIQ_LIVE && SITE.MELODIQ_PLAY_STORE_URL) {
+  const melodiqPlayUrl = SITE.MELODIQ_PLAY_URL || SITE.MELODIQ_PLAY_STORE_URL;
+  if (SITE.MELODIQ_LIVE && melodiqPlayUrl) {
     melodiqLiveBtns.forEach(el => {
-      el.href = SITE.MELODIQ_PLAY_STORE_URL;
+      el.href = melodiqPlayUrl;
       el.style.display = 'inline-flex';
+      el.removeAttribute('hidden');
     });
     melodiqComingBtns.forEach(el => {
       el.style.display = 'none';
+      el.setAttribute('hidden', '');
     });
   } else {
     melodiqLiveBtns.forEach(el => {
       el.style.display = 'none';
+      el.setAttribute('hidden', '');
     });
     melodiqComingBtns.forEach(el => {
       el.style.display = 'inline-flex';
+      el.removeAttribute('hidden');
     });
   }
 });
