@@ -11,12 +11,13 @@ const SITE_CONFIG = {
   // Product #1: Melodiq (Flagship Audio Player)
   MELODIQ_NAME:         "Melodiq",
   MELODIQ_TAGLINE:      "Modern Android music player and regional audio discovery companion.",
-  MELODIQ_STATUS:       "Coming Soon",
+  MELODIQ_STATUS:       "Live on Google Play",
   MELODIQ_VERSION:      "1.0.0",
   MELODIQ_MIN_ANDROID:  "Android 5.0 (API 21)+",
   MELODIQ_TARGET_SDK:   "Target SDK 36",
-  MELODIQ_LIVE:         false,               // Switch to true once Google Play listing is live
-  MELODIQ_PLAY_STORE_URL: "https://google.com", // Google Play Store listing URL
+  MELODIQ_LIVE:         true,                // Live on Google Play Store
+  MELODIQ_PLAY_STORE_URL: "https://play.google.com/store/apps/details?id=com.curiovix.melodiq", // Google Play Store listing URL
+  MELODIQ_PLAY_URL:     "https://play.google.com/store/apps/details?id=com.curiovix.melodiq",
 
   // Product #2: StorySplitz (Video Toolkit - Coming Soon)
   APP_NAME:             "StorySplitz",
