@@ -65,7 +65,7 @@
 </div>
 
 <div class="legal-body">
-  <span class="legal-date">Effective Date: November 2026 &middot; Last updated: December 10, 2026</span>
+  <span class="legal-date">Effective Date: November 2026 &middot; Last updated: December 27, 2026</span>
   <div class="legal-note">
     <strong>About Melodiq (v1.0.0, Developer: Curiovix, Contact: curiovix.support@gmail.com):</strong> Modern, lightweight Android music player and audio discovery companion featuring on-device taste personalization, regional music discovery, real-time synced lyrics, sleep timer with smooth volume fade-out, offline local audio playback, and hands-free voice search.
   </div>
@@ -73,14 +73,19 @@
   <h2>1. Local-First Architecture (No User Accounts)</h2>
   <p>Melodiq requires no user registration, login, password, or cloud profile. Favorites, custom playlists, listening history, and taste profiles are stored strictly on-device in sandboxed local Hive storage (<code>allowBackup="false"</code>). Curiovix operates no backend servers collecting user accounts or personal listening databases.</p>
 
-  <h2>2. Advertising &amp; Google UMP Consent</h2>
+  <h2>2. Advertising, Mediation Partners &amp; Google UMP Consent</h2>
   <p>Melodiq integrates Google AdMob (<code>google_mobile_ads</code>) to display App Open ads and muted Now-Playing Native ads. AdMob may collect device identifiers (such as the Android Advertising ID), IP address, and ad interaction diagnostics for ad delivery, frequency capping, and fraud prevention. For users in the EEA, UK, and Switzerland, Melodiq uses Google's User Messaging Platform (UMP) SDK in fail-closed mode to obtain consent before loading ads. Users can reset or opt out of personalized advertising anytime via Android Settings &rarr; Privacy &rarr; Ads or the in-app Manage Ad Consent option.</p>
+  <p>Melodiq also uses the following Google AdMob Mediation bidding partners to serve and measure advertisements:</p>
+  <ul>
+    <li><strong>Meta Audience Network (Google AdMob Bidding Partner):</strong> Used via Google AdMob Mediation to serve relevant native advertisements; may collect device identifiers and ad interaction metrics in accordance with the <a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer">Meta Privacy Policy</a>.</li>
+    <li><strong>Liftoff Monetize / Vungle (Google AdMob Bidding Partner):</strong> Used via Google AdMob Mediation to serve relevant app open and native advertisements; may process device identifiers, IP address, and ad performance metrics in accordance with the <a href="https://liftoff.io/privacy-policy/" target="_blank" rel="noopener noreferrer">Liftoff Privacy Policy</a>.</li>
+  </ul>
 
   <h2>3. Encrypted Regional Language Lookup (ipwho.is)</h2>
   <p>When "Auto" language mode is selected on <code>en_IN</code> devices, Melodiq performs a periodic encrypted HTTPS region lookup via <code>ipwho.is</code> (cached locally on-device with a 2-hour TTL) solely to tailor regional music defaults (e.g., Telugu in Andhra Pradesh/Telangana). As part of any standard HTTPS network request, the external regional lookup provider (<code>ipwho.is</code>) receives the device's IP address to resolve approximate region/state; Curiovix does not collect, log, or retain IP addresses on any server. Devices with explicit system locales resolve language 100% locally with zero network requests.</p>
 
   <h2>4. Music Metadata, Stream Resolution &amp; Lyrics Requests</h2>
-  <p>When you search for music, browse regional charts, or play audio streams, Melodiq sends search queries and track/album identifiers over encrypted HTTPS (<code>usesCleartextTraffic="false"</code>) to third-party public music metadata and audio stream endpoints solely to retrieve song details, cover artwork URLs, and playback streams. Like any internet request, those endpoints receive standard connection details (such as your IP address and device user-agent) and handle them under their own practices, which Curiovix does not control. Melodiq does not include your contacts, local audio files, or a Curiovix account profile in these requests, and Curiovix operates no developer-hosted databases collecting user accounts or listening habits. Synchronized lyrics are retrieved over encrypted HTTPS via LrcLib (<a href="https://lrclib.net" target="_blank" rel="noopener">lrclib.net</a>).</p>
+  <p>When you search for music, browse regional charts, or play audio streams, Melodiq sends search queries and track/album identifiers over encrypted HTTPS (<code>usesCleartextTraffic="false"</code>) to third-party public music metadata and audio stream endpoints solely to retrieve song details, cover artwork URLs, and playback streams. Like any internet request, those endpoints receive standard connection details (such as your IP address and device user-agent) and handle them under their own practices, which Curiovix does not control. Melodiq does not include your contacts, local audio files, or a Curiovix account profile in these requests, and Curiovix operates no developer-hosted databases collecting user accounts or listening habits. Synchronized lyrics are retrieved over encrypted HTTPS via LrcLib (<a href="https://lrclib.net" target="_blank" rel="noopener">lrclib.net</a>). Public song metadata and high-resolution square album artwork lookups may also query the Apple iTunes Search API (<code>itunes.apple.com</code>) over encrypted HTTPS, with no personal user account data transmitted.</p>
 
   <h2>5. Device Permissions (READ_MEDIA_AUDIO &amp; Optional RECORD_AUDIO)</h2>
   <p>Storage/media audio permission (<code>READ_MEDIA_AUDIO</code> on Android 13+ / <code>READ_EXTERNAL_STORAGE</code> on Android 12 and below) is used solely to scan and play audio files already stored locally on the user's device. Optional microphone permission (<code>RECORD_AUDIO</code>) is requested only when the user taps the voice search button and uses Android's system speech-recognition service (which may process voice audio via Google or device speech services depending on the user's Android speech settings) to convert speech into a search query; Curiovix never records, stores, or uploads voice audio.</p>
@@ -88,10 +93,13 @@
   <h2>6. Data Retention &amp; User Deletion Rights</h2>
   <p>Because all user preferences and history reside locally on-device, users can permanently delete all stored app data at any time via Android Settings &rarr; Apps &rarr; Melodiq &rarr; Storage &rarr; Clear Data, or by uninstalling the app. Contact <a href="mailto:curiovix.support@gmail.com">curiovix.support@gmail.com</a> for any privacy inquiries.</p>
 
-  <h2>7. Third-Party Services &amp; Privacy Policies</h2>
+  <h2>7. Third-Party Services, Metadata &amp; Privacy Policies</h2>
   <p>External services integrated into or accessed by Melodiq operate under their respective privacy policies:</p>
   <ul>
     <li>Google AdMob &amp; Google UMP &mdash; <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
+    <li>Meta Audience Network (Google AdMob Bidding Partner) &mdash; <a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer">Meta Privacy Policy</a></li>
+    <li>Liftoff Monetize / Vungle (Google AdMob Bidding Partner) &mdash; <a href="https://liftoff.io/privacy-policy/" target="_blank" rel="noopener noreferrer">Liftoff Privacy Policy</a></li>
+    <li>Apple iTunes Search API (<code>itunes.apple.com</code> &mdash; Public Song Metadata &amp; Square Album Artwork) &mdash; <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">Apple Privacy Policy</a> (no personal user account data transmitted)</li>
     <li>Third-party public music metadata &amp; stream endpoints &mdash; governed by each endpoint's own privacy practices</li>
     <li>LrcLib (Public Lyrics Provider) &mdash; <a href="https://lrclib.net" target="_blank" rel="noopener">LrcLib Website</a></li>
     <li>ipwho.is (Regional Lookup API) &mdash; <a href="https://ipwho.is" target="_blank" rel="noopener">ipwho.is Privacy</a></li>
