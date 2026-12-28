@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#0B0F1A" />
+  <meta name="color-scheme" content="dark" />
+  <title>Opening Melodiq on Google Play&hellip;</title>
+  <script>
+    (function () {
+      var playUrl = "https://play.google.com/store/apps/details?id=com.curiovix.melodiq";
+      var intentUrl = "intent://details?id=com.curiovix.melodiq#Intent;scheme=market;package=com.android.vending;S.browser_fallback_url=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.curiovix.melodiq;end";
+
+      if (/Android/i.test(navigator.userAgent)) {
+        window.location.replace(intentUrl);
+        setTimeout(function () {
+          if (!document.hidden) {
+            window.location.replace(playUrl);
+          }
+        }, 900);
+      } else {
+        window.location.replace(playUrl);
+      }
+    })();
+  </script>
+  <noscript>
+    <meta http-equiv="refresh" content="0;url=https://play.google.com/store/apps/details?id=com.curiovix.melodiq" />
+  </noscript>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      height: 100%;
+      background-color: #0B0F1A;
+      color: #F1F5F9;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color-scheme: dark;
+    }
+    body {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      text-align: center;
+    }
+    .wrap {
+      max-width: 360px;
+      width: 100%;
+    }
+    .hint {
+      font-size: 0.92rem;
+      color: #94A3B8;
+      margin-bottom: 18px;
+      line-height: 1.5;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 13px 24px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #FFFFFF 0%, #CBD5E1 100%);
+      color: #0B0F1A;
+      font-weight: 600;
+      font-size: 0.95rem;
+      text-decoration: none;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+      transition: opacity 0.15s ease;
+    }
+    .btn:active {
+      opacity: 0.85;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <p class="hint">Redirecting to Google Play&hellip;</p>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.curiovix.melodiq" rel="noopener noreferrer">
+      Open Melodiq on Google Play
+    </a>
+  </main>
+</body>
+</html>
